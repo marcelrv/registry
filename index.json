@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated": "2026-12-01T02:21:55.055Z",
-  "esposLatest": "0.34.0",
+  "updated": "2026-12-01T21:19:03.801Z",
+  "esposLatest": "0.35.0",
   "projects": [
     {
       "id": "8relay",
