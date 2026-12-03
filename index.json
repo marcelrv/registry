@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-02T05:25:11.416Z",
+  "updated": "2026-12-03T19:33:44.894Z",
   "esposLatest": "0.35.0",
   "projects": [
     {
@@ -2375,6 +2375,29 @@
       "webAssetsBranch": "release-assets",
       "releases": [
         {
+          "version": "0.3.0",
+          "tag": "v0.3.0",
+          "espos": "0.33.0",
+          "channel": "stable",
+          "publishedAt": "2026-12-03T01:41:13Z",
+          "notes": "<!-- Release notes generated using configuration in .github/release.yml at main -->",
+          "notesUrl": "https://github.com/Colug0/espos-din-meter/releases/tag/v0.3.0",
+          "builds": [
+            {
+              "target": "esp32s3",
+              "boardId": "m5stack-din-meter",
+              "otaUrl": "https://github.com/Colug0/espos-din-meter/releases/download/v0.3.0/din-meter-esp32s3-v0.3.0-ota.bin",
+              "otaWebUrl": "https://raw.githubusercontent.com/Colug0/espos-din-meter/release-assets/v0.3.0/din-meter-esp32s3-v0.3.0-ota.bin",
+              "otaBytes": 1773568,
+              "otaSha256": "47fd8931be0ab0de48e141bf46d053932e0d1fe4d3676e1357d22dc240390d58",
+              "mergedUrl": "https://github.com/Colug0/espos-din-meter/releases/download/v0.3.0/din-meter-esp32s3-v0.3.0-merged.bin",
+              "mergedWebUrl": "https://raw.githubusercontent.com/Colug0/espos-din-meter/release-assets/v0.3.0/din-meter-esp32s3-v0.3.0-merged.bin",
+              "mergedBytes": 8323072,
+              "mergedSha256": "79b60f55452527f396e54e98dad09459f9cc83725cf32ef9957c77dbe52e1aba"
+            }
+          ]
+        },
+        {
           "version": "0.2.1",
           "tag": "v0.2.1",
           "espos": "0.33.0",
@@ -2433,11 +2456,9 @@
               "target": "esp32s3",
               "boardId": "m5stack-din-meter",
               "otaUrl": "https://github.com/Colug0/espos-din-meter/releases/download/v0.1.1/din-meter-esp32s3-v0.1.1-ota.bin",
-              "otaWebUrl": "https://raw.githubusercontent.com/Colug0/espos-din-meter/release-assets/v0.1.1/din-meter-esp32s3-v0.1.1-ota.bin",
               "otaBytes": 1708032,
               "otaSha256": "5e0e340106e7bc06892e2c8bdb4073b661201a69652eb01d47bbf9da9433675b",
               "mergedUrl": "https://github.com/Colug0/espos-din-meter/releases/download/v0.1.1/din-meter-esp32s3-v0.1.1-merged.bin",
-              "mergedWebUrl": "https://raw.githubusercontent.com/Colug0/espos-din-meter/release-assets/v0.1.1/din-meter-esp32s3-v0.1.1-merged.bin",
               "mergedBytes": 8323072,
               "mergedSha256": "46eed9a7140f7c297fe591c2a49b108b584d4adb11d445fe988ba40234d35680"
             }
@@ -3698,7 +3719,7 @@
           "name": "NMEA Gateway",
           "boardId": "esp32c3-devkit",
           "support": "builds",
-          "downloads": 8
+          "downloads": 9
         }
       ]
     },
@@ -3814,7 +3835,7 @@
           "name": "DIN Meter Signal K display",
           "boardId": "m5stack-din-meter",
           "support": "tested",
-          "downloads": 17
+          "downloads": 23
         }
       ]
     },
@@ -3938,7 +3959,7 @@
           "name": "P4 Cockpit",
           "boardId": "waveshare-p4-touch-7b",
           "support": "tested",
-          "downloads": 58
+          "downloads": 60
         },
         {
           "id": "ble-gateway",
@@ -3985,7 +4006,7 @@
           "id": "cockpit",
           "name": "P4 Cockpit",
           "boardId": "waveshare-p4-touch-x-7",
-          "downloads": 57
+          "downloads": 59
         },
         {
           "id": "ble-gateway",
@@ -4044,7 +4065,7 @@
           "id": "8relay",
           "name": "8-Relay Switch Bank",
           "boardId": "waveshare-esp32-s3-eth-8di-8ro-c",
-          "downloads": 90
+          "downloads": 91
         }
       ]
     }
@@ -4068,7 +4089,7 @@
           "id": "waveshare-p4-touch-7b",
           "name": "Waveshare ESP32-P4 7-inch touch display (7B, 1024x600)",
           "fits": true,
-          "downloads": 58,
+          "downloads": 60,
           "support": "tested"
         },
         {
@@ -4082,7 +4103,7 @@
           "id": "waveshare-p4-touch-x-7",
           "name": "Waveshare ESP32-P4 7-inch touch display (X series, 720x1280)",
           "fits": true,
-          "downloads": 57
+          "downloads": 59
         }
       ]
     },
@@ -4165,7 +4186,7 @@
           "id": "waveshare-esp32-s3-eth-8di-8ro-c",
           "name": "Waveshare ESP32-S3 8-relay board with Ethernet and CAN",
           "fits": true,
-          "downloads": 90
+          "downloads": 91
         }
       ]
     },
@@ -4187,20 +4208,27 @@
           "id": "waveshare-p4-touch-7b",
           "name": "Waveshare ESP32-P4 7-inch touch display (7B, 1024x600)",
           "fits": true,
-          "downloads": 64,
+          "downloads": 66,
           "support": "tested"
         },
         {
           "id": "waveshare-p4-touch-x-7",
           "name": "Waveshare ESP32-P4 7-inch touch display (X series, 720x1280)",
           "fits": false,
-          "downloads": 57
+          "downloads": 59
         },
         {
           "id": "esp32-devkit",
           "name": "ESP32 development board",
           "fits": false,
           "downloads": 12,
+          "support": "builds"
+        },
+        {
+          "id": "esp32c3-devkit",
+          "name": "ESP32-C3 development board",
+          "fits": false,
+          "downloads": 9,
           "support": "builds"
         },
         {
@@ -4215,13 +4243,6 @@
           "name": "Waveshare ESP32-C5 dual-band WiFi 6 development board",
           "fits": false,
           "downloads": 9,
-          "support": "builds"
-        },
-        {
-          "id": "esp32c3-devkit",
-          "name": "ESP32-C3 development board",
-          "fits": false,
-          "downloads": 8,
           "support": "builds"
         },
         {
@@ -4276,7 +4297,7 @@
           "id": "m5stack-din-meter",
           "name": "M5Stack DIN Meter (DIN-rail display with knob)",
           "fits": true,
-          "downloads": 17,
+          "downloads": 23,
           "support": "tested"
         }
       ]
