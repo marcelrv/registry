@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated": "2026-12-04T05:26:10.679Z",
-  "esposLatest": "0.37.0",
+  "updated": "2026-12-04T19:15:21.364Z",
+  "esposLatest": "0.37.1",
   "projects": [
     {
       "id": "8relay",
@@ -3841,7 +3841,7 @@
           "name": "NMEA Gateway",
           "boardId": "esp32-devkit",
           "support": "builds",
-          "downloads": 12
+          "downloads": 14
         }
       ]
     },
@@ -3864,7 +3864,7 @@
           "name": "NMEA Gateway",
           "boardId": "esp32c3-devkit",
           "support": "builds",
-          "downloads": 9
+          "downloads": 11
         }
       ]
     },
@@ -3904,7 +3904,7 @@
           "name": "NMEA Gateway",
           "boardId": "esp32c6-devkit",
           "support": "builds",
-          "downloads": 6
+          "downloads": 8
         }
       ]
     },
@@ -3938,7 +3938,7 @@
           "name": "NMEA Gateway",
           "boardId": "esp32s3-devkit",
           "support": "builds",
-          "downloads": 9
+          "downloads": 11
         }
       ]
     },
@@ -4067,7 +4067,7 @@
           "name": "NMEA Gateway",
           "boardId": "waveshare-esp32-c5-wifi6-kit",
           "support": "builds",
-          "downloads": 9
+          "downloads": 11
         }
       ]
     },
@@ -4118,7 +4118,7 @@
           "name": "NMEA Gateway",
           "boardId": "waveshare-p4-touch-7b",
           "support": "builds",
-          "downloads": 6
+          "downloads": 8
         }
       ]
     },
@@ -4353,7 +4353,7 @@
           "id": "waveshare-p4-touch-7b",
           "name": "Waveshare ESP32-P4 7-inch touch display (7B, 1024x600)",
           "fits": true,
-          "downloads": 66,
+          "downloads": 68,
           "support": "tested"
         },
         {
@@ -4366,35 +4366,35 @@
           "id": "esp32-devkit",
           "name": "ESP32 development board",
           "fits": false,
-          "downloads": 12,
+          "downloads": 14,
           "support": "builds"
         },
         {
           "id": "esp32c3-devkit",
           "name": "ESP32-C3 development board",
           "fits": false,
-          "downloads": 9,
+          "downloads": 11,
           "support": "builds"
         },
         {
           "id": "esp32s3-devkit",
           "name": "ESP32-S3 development board",
           "fits": false,
-          "downloads": 9,
+          "downloads": 11,
           "support": "builds"
         },
         {
           "id": "waveshare-esp32-c5-wifi6-kit",
           "name": "Waveshare ESP32-C5 dual-band WiFi 6 development board",
           "fits": false,
-          "downloads": 9,
+          "downloads": 11,
           "support": "builds"
         },
         {
           "id": "esp32c6-devkit",
           "name": "ESP32-C6 development board",
           "fits": false,
-          "downloads": 6,
+          "downloads": 8,
           "support": "builds"
         }
       ]
