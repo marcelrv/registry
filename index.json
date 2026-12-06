@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-05T19:20:47.885Z",
+  "updated": "2026-12-06T19:20:55.537Z",
   "esposLatest": "0.37.1",
   "projects": [
     {
@@ -3834,7 +3834,7 @@
           "id": "ble-gateway",
           "name": "BLE Gateway",
           "boardId": "esp32-devkit",
-          "downloads": 42
+          "downloads": 43
         },
         {
           "id": "nmea-gateway",
@@ -4210,7 +4210,7 @@
           "id": "8relay",
           "name": "8-Relay Switch Bank",
           "boardId": "waveshare-esp32-s3-eth-8di-8ro-c",
-          "downloads": 91
+          "downloads": 93
         }
       ]
     }
@@ -4311,7 +4311,7 @@
           "id": "esp32-devkit",
           "name": "ESP32 development board",
           "fits": true,
-          "downloads": 42
+          "downloads": 43
         }
       ]
     },
@@ -4331,7 +4331,7 @@
           "id": "waveshare-esp32-s3-eth-8di-8ro-c",
           "name": "Waveshare ESP32-S3 8-relay board with Ethernet and CAN",
           "fits": true,
-          "downloads": 91
+          "downloads": 93
         }
       ]
     },
