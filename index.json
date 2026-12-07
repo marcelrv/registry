@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-06T22:22:53.531Z",
+  "updated": "2026-12-07T00:12:31.723Z",
   "esposLatest": "0.37.1",
   "projects": [
     {
@@ -3604,6 +3604,57 @@
       "official": true,
       "releases": [
         {
+          "version": "0.2.3",
+          "tag": "v0.2.3",
+          "espos": "0.37.1",
+          "channel": "stable",
+          "publishedAt": "2026-12-07T00:08:11Z",
+          "notes": "<!-- Release notes generated using configuration in .github/release.yml at main -->",
+          "notesUrl": "https://github.com/dirkwa/espos-zigbee-coordinator/releases/tag/v0.2.3",
+          "builds": [
+            {
+              "target": "esp32c5",
+              "boardId": "waveshare-esp32-c5-wifi6-kit",
+              "otaUrl": "https://github.com/dirkwa/espos-zigbee-coordinator/releases/download/v0.2.3/zigbee-coordinator-esp32c5-v0.2.3-ota.bin",
+              "otaWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-zigbee-coordinator/release-assets/v0.2.3/zigbee-coordinator-esp32c5-v0.2.3-ota.bin",
+              "otaBytes": 1839104,
+              "otaSha256": "07b196a66bf56d2071fdf685b4cc2dd432d4f984c8932a7f654743dc84fd3761",
+              "mergedUrl": "https://github.com/dirkwa/espos-zigbee-coordinator/releases/download/v0.2.3/zigbee-coordinator-esp32c5-v0.2.3-merged.bin",
+              "mergedWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-zigbee-coordinator/release-assets/v0.2.3/zigbee-coordinator-esp32c5-v0.2.3-merged.bin",
+              "mergedBytes": 15728640,
+              "mergedSha256": "624b6077bf63d851a7f1bbbaf4cd82edd7813f522506cb3d451eb42ff6dc4d54"
+            },
+            {
+              "target": "esp32c6",
+              "boardId": "esp32c6-devkit",
+              "otaUrl": "https://github.com/dirkwa/espos-zigbee-coordinator/releases/download/v0.2.3/zigbee-coordinator-esp32c6-v0.2.3-ota.bin",
+              "otaWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-zigbee-coordinator/release-assets/v0.2.3/zigbee-coordinator-esp32c6-v0.2.3-ota.bin",
+              "otaBytes": 1773568,
+              "otaSha256": "917b4f9ce3812dd01d6d1ca3a35c8c283c7af954f5d20440c66fb6d1b1fff523",
+              "mergedUrl": "https://github.com/dirkwa/espos-zigbee-coordinator/releases/download/v0.2.3/zigbee-coordinator-esp32c6-v0.2.3-merged.bin",
+              "mergedWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-zigbee-coordinator/release-assets/v0.2.3/zigbee-coordinator-esp32c6-v0.2.3-merged.bin",
+              "mergedBytes": 8323072,
+              "mergedSha256": "c692c14c3c68c68c9b57c591593f1824ce0d8d3ebf3441c3618a26fb3f4263fd",
+              "mergedByFlash": [
+                {
+                  "flashBytes": 8388608,
+                  "url": "https://github.com/dirkwa/espos-zigbee-coordinator/releases/download/v0.2.3/zigbee-coordinator-esp32c6-v0.2.3-merged-8mb.bin",
+                  "webUrl": "https://raw.githubusercontent.com/dirkwa/espos-zigbee-coordinator/release-assets/v0.2.3/zigbee-coordinator-esp32c6-v0.2.3-merged-8mb.bin",
+                  "bytes": 8323072,
+                  "sha256": "c692c14c3c68c68c9b57c591593f1824ce0d8d3ebf3441c3618a26fb3f4263fd"
+                },
+                {
+                  "flashBytes": 16777216,
+                  "url": "https://github.com/dirkwa/espos-zigbee-coordinator/releases/download/v0.2.3/zigbee-coordinator-esp32c6-v0.2.3-merged-16mb.bin",
+                  "webUrl": "https://raw.githubusercontent.com/dirkwa/espos-zigbee-coordinator/release-assets/v0.2.3/zigbee-coordinator-esp32c6-v0.2.3-merged-16mb.bin",
+                  "bytes": 15728640,
+                  "sha256": "d94c3ea35cb39926577cf8706aad4baefdff45870ed5fec13bbe1df24ae07e6d"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "version": "0.2.2",
           "tag": "v0.2.2",
           "espos": "0.37.1",
@@ -3820,11 +3871,9 @@
               "target": "esp32c5",
               "boardId": "waveshare-esp32-c5-wifi6-kit",
               "otaUrl": "https://github.com/dirkwa/espos-zigbee-coordinator/releases/download/v0.1.0/zigbee-coordinator-esp32c5-v0.1.0-ota.bin",
-              "otaWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-zigbee-coordinator/release-assets/v0.1.0/zigbee-coordinator-esp32c5-v0.1.0-ota.bin",
               "otaBytes": 1773568,
               "otaSha256": "90ca42039a566cbee2543af188fc435387ffdcc3da33098b8afa620f4ca339ea",
               "mergedUrl": "https://github.com/dirkwa/espos-zigbee-coordinator/releases/download/v0.1.0/zigbee-coordinator-esp32c5-v0.1.0-merged.bin",
-              "mergedWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-zigbee-coordinator/release-assets/v0.1.0/zigbee-coordinator-esp32c5-v0.1.0-merged.bin",
               "mergedBytes": 15728640,
               "mergedSha256": "de9fb70a39bbf5381400cafcb7c78a552ea77c3f9d1d7210fd0ba7d8d86bc01c"
             },
@@ -3832,25 +3881,21 @@
               "target": "esp32c6",
               "boardId": "esp32c6-devkit",
               "otaUrl": "https://github.com/dirkwa/espos-zigbee-coordinator/releases/download/v0.1.0/zigbee-coordinator-esp32c6-v0.1.0-ota.bin",
-              "otaWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-zigbee-coordinator/release-assets/v0.1.0/zigbee-coordinator-esp32c6-v0.1.0-ota.bin",
               "otaBytes": 1773568,
               "otaSha256": "b1f0910dcf3b0b30c1adad52421f231cedacfd41252fc7e4cf04914fb4fb2f0b",
               "mergedUrl": "https://github.com/dirkwa/espos-zigbee-coordinator/releases/download/v0.1.0/zigbee-coordinator-esp32c6-v0.1.0-merged.bin",
-              "mergedWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-zigbee-coordinator/release-assets/v0.1.0/zigbee-coordinator-esp32c6-v0.1.0-merged.bin",
               "mergedBytes": 8323072,
               "mergedSha256": "1393ce0f507155ade6a0ff2a7e5cc0c33ef70356aef7770116f87ef34830c3a7",
               "mergedByFlash": [
                 {
                   "flashBytes": 8388608,
                   "url": "https://github.com/dirkwa/espos-zigbee-coordinator/releases/download/v0.1.0/zigbee-coordinator-esp32c6-v0.1.0-merged-8mb.bin",
-                  "webUrl": "https://raw.githubusercontent.com/dirkwa/espos-zigbee-coordinator/release-assets/v0.1.0/zigbee-coordinator-esp32c6-v0.1.0-merged-8mb.bin",
                   "bytes": 8323072,
                   "sha256": "1393ce0f507155ade6a0ff2a7e5cc0c33ef70356aef7770116f87ef34830c3a7"
                 },
                 {
                   "flashBytes": 16777216,
                   "url": "https://github.com/dirkwa/espos-zigbee-coordinator/releases/download/v0.1.0/zigbee-coordinator-esp32c6-v0.1.0-merged-16mb.bin",
-                  "webUrl": "https://raw.githubusercontent.com/dirkwa/espos-zigbee-coordinator/release-assets/v0.1.0/zigbee-coordinator-esp32c6-v0.1.0-merged-16mb.bin",
                   "bytes": 15728640,
                   "sha256": "876291695ad1d8dd286aded25240119bc314dd9044609e52407d64a85d94634f"
                 }
@@ -3948,7 +3993,7 @@
           "name": "Zigbee Coordinator",
           "boardId": "esp32c6-devkit",
           "support": "builds",
-          "downloads": 11
+          "downloads": 12
         },
         {
           "id": "nmea-gateway",
@@ -4100,18 +4145,18 @@
       "notes": "WiFi on 2.4 and 5 GHz. Sold as N16R8 (8 MB PSRAM) and N16R4 (4 MB); the -M versions come with the pin headers soldered on.",
       "projects": [
         {
+          "id": "zigbee-coordinator",
+          "name": "Zigbee Coordinator",
+          "boardId": "waveshare-esp32-c5-wifi6-kit",
+          "support": "builds",
+          "downloads": 15
+        },
+        {
           "id": "ble-gateway",
           "name": "BLE Gateway",
           "boardId": "waveshare-esp32-c5-wifi6-kit",
           "support": "tested",
           "downloads": 14
-        },
-        {
-          "id": "zigbee-coordinator",
-          "name": "Zigbee Coordinator",
-          "boardId": "waveshare-esp32-c5-wifi6-kit",
-          "support": "builds",
-          "downloads": 13
         },
         {
           "id": "nmea-gateway",
@@ -4464,14 +4509,14 @@
           "id": "waveshare-esp32-c5-wifi6-kit",
           "name": "Waveshare ESP32-C5 dual-band WiFi 6 development board",
           "fits": true,
-          "downloads": 13,
+          "downloads": 15,
           "support": "builds"
         },
         {
           "id": "esp32c6-devkit",
           "name": "ESP32-C6 development board",
           "fits": true,
-          "downloads": 11,
+          "downloads": 12,
           "support": "builds"
         }
       ]
