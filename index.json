@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-07T01:43:56.434Z",
+  "updated": "2026-12-07T17:45:31.604Z",
   "esposLatest": "0.37.1",
   "projects": [
     {
@@ -332,14 +332,15 @@
           "target": "esp32c6",
           "assetSegment": "esp32c6",
           "flashMinBytes": 8388608,
-          "name": "ESP32-C6 development board",
-          "notes": "Boards with the ESP32-C6-MINI-1U module have no antenna on the board: without an external one the radio hears nothing."
+          "notes": "Boards with the ESP32-C6-MINI-1U module have no antenna on the board: without an external one the radio hears nothing. Buy the 8 or 16 MB version, with N8 or N16 in the module's name: a 4 MB board's update slots are too small for this firmware, or leave it no room to grow.",
+          "name": "ESP32-C6 development board"
         },
         {
           "id": "esp32s3-devkit",
           "target": "esp32s3",
           "assetSegment": "esp32s3",
           "flashMinBytes": 8388608,
+          "notes": "Buy the 8 or 16 MB version, with N8 or N16 in the module's name: a 4 MB board's update slots are too small for this firmware, or leave it no room to grow.",
           "name": "ESP32-S3 development board"
         },
         {
@@ -347,8 +348,8 @@
           "target": "esp32",
           "assetSegment": "esp32",
           "flashMinBytes": 8388608,
-          "name": "ESP32 development board",
-          "notes": "Needs chip revision 3 or later for signed updates, which every ESP32-WROOM-32E and WROVER-E module has."
+          "notes": "Needs chip revision 3 or later for signed updates, which every ESP32-WROOM-32E and WROVER-E module has. Buy the 8 or 16 MB version, with N8 or N16 in the module's name: a 4 MB board's update slots are too small for this firmware, or leave it no room to grow.",
+          "name": "ESP32 development board"
         },
         {
           "id": "waveshare-esp32-c5-wifi6-kit",
@@ -4048,7 +4049,7 @@
           "id": "ble-gateway",
           "name": "BLE Gateway",
           "boardId": "esp32-devkit",
-          "downloads": 43
+          "downloads": 46
         },
         {
           "id": "nmea-gateway",
@@ -4090,7 +4091,8 @@
       "target": "esp32c6",
       "flashSizes": [
         4194304,
-        8388608
+        8388608,
+        16777216
       ],
       "image": "https://raw.githubusercontent.com/signalk-espOS/registry/main/boards/photos/esp32c6-devkit.png",
       "imageCredit": "Espressif Systems, CC BY-SA 4.0, from espressif/esp-dev-kits",
@@ -4104,7 +4106,7 @@
           "id": "ble-gateway",
           "name": "BLE Gateway",
           "boardId": "esp32c6-devkit",
-          "downloads": 46
+          "downloads": 48
         },
         {
           "id": "zigbee-coordinator",
@@ -4145,7 +4147,7 @@
           "id": "ble-gateway",
           "name": "BLE Gateway",
           "boardId": "esp32s3-devkit",
-          "downloads": 44
+          "downloads": 46
         },
         {
           "id": "nmea-gateway",
@@ -4267,14 +4269,14 @@
           "name": "Zigbee Coordinator",
           "boardId": "waveshare-esp32-c5-wifi6-kit",
           "support": "builds",
-          "downloads": 17
+          "downloads": 18
         },
         {
           "id": "ble-gateway",
           "name": "BLE Gateway",
           "boardId": "waveshare-esp32-c5-wifi6-kit",
           "support": "tested",
-          "downloads": 14
+          "downloads": 16
         },
         {
           "id": "nmea-gateway",
@@ -4325,7 +4327,7 @@
           "name": "BLE Gateway",
           "boardId": "waveshare-p4-poe",
           "support": "tested",
-          "downloads": 16
+          "downloads": 17
         },
         {
           "id": "nmea-gateway",
@@ -4372,7 +4374,7 @@
           "name": "BLE Gateway",
           "boardId": "waveshare-p4-poe",
           "support": "tested",
-          "downloads": 16
+          "downloads": 17
         }
       ]
     },
@@ -4395,7 +4397,7 @@
           "name": "BLE Gateway",
           "boardId": "waveshare-p4-poe",
           "support": "tested",
-          "downloads": 16
+          "downloads": 17
         }
       ]
     },
@@ -4482,7 +4484,7 @@
           "id": "waveshare-p4-poe-eth",
           "name": "Waveshare ESP32-P4 Ethernet board with PoE",
           "fits": true,
-          "downloads": 16,
+          "downloads": 17,
           "support": "tested",
           "reason": "Wired Ethernet: the radio does nothing but Bluetooth, and one cable powers it."
         },
@@ -4490,21 +4492,21 @@
           "id": "waveshare-p4-touch-7b",
           "name": "Waveshare ESP32-P4 7-inch touch display (7B, 1024x600)",
           "fits": true,
-          "downloads": 16,
+          "downloads": 17,
           "support": "tested"
         },
         {
           "id": "waveshare-p4-touch-x-7",
           "name": "Waveshare ESP32-P4 7-inch touch display (X series, 720x1280)",
           "fits": true,
-          "downloads": 16,
+          "downloads": 17,
           "support": "tested"
         },
         {
           "id": "waveshare-esp32-c5-wifi6-kit",
           "name": "Waveshare ESP32-C5 dual-band WiFi 6 development board",
           "fits": true,
-          "downloads": 14,
+          "downloads": 16,
           "support": "tested",
           "reason": "Dual-band WiFi: joins a 5 GHz network, which the other boards here cannot."
         },
@@ -4512,20 +4514,20 @@
           "id": "esp32c6-devkit",
           "name": "ESP32-C6 development board",
           "fits": true,
-          "downloads": 46,
-          "reason": "The cheapest way to start."
-        },
-        {
-          "id": "esp32s3-devkit",
-          "name": "ESP32-S3 development board",
-          "fits": true,
-          "downloads": 44
+          "downloads": 48,
+          "reason": "The cheapest way to start: get the 8 MB version (N8 in the name), as the gateway does not fit in 4 MB."
         },
         {
           "id": "esp32-devkit",
           "name": "ESP32 development board",
           "fits": true,
-          "downloads": 43
+          "downloads": 46
+        },
+        {
+          "id": "esp32s3-devkit",
+          "name": "ESP32-S3 development board",
+          "fits": true,
+          "downloads": 46
         }
       ]
     },
@@ -4627,7 +4629,7 @@
           "id": "waveshare-esp32-c5-wifi6-kit",
           "name": "Waveshare ESP32-C5 dual-band WiFi 6 development board",
           "fits": true,
-          "downloads": 17,
+          "downloads": 18,
           "support": "builds"
         },
         {
