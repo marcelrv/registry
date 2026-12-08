@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-08T18:11:48.681Z",
+  "updated": "2026-12-08T18:13:39.253Z",
   "esposLatest": "0.38.0",
   "projects": [
     {
@@ -3230,6 +3230,151 @@
       "official": true,
       "releases": [
         {
+          "version": "0.3.1",
+          "tag": "v0.3.1",
+          "espos": "0.38.0",
+          "channel": "stable",
+          "publishedAt": "2026-12-08T18:07:52Z",
+          "notes": "<!-- Release notes generated using configuration in .github/release.yml at main -->",
+          "notesUrl": "https://github.com/dirkwa/espos-nmea-gateway/releases/tag/v0.3.1",
+          "builds": [
+            {
+              "target": "esp32",
+              "boardId": "esp32-devkit",
+              "otaUrl": "https://github.com/dirkwa/espos-nmea-gateway/releases/download/v0.3.1/nmea-gateway-esp32-v0.3.1-ota.bin",
+              "otaWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-nmea-gateway/release-assets/v0.3.1/nmea-gateway-esp32-v0.3.1-ota.bin",
+              "otaBytes": 1314816,
+              "otaSha256": "9c525bbc93193d25b5c9e2f896ae3a44386ef732bbea82e7e9db07c15a668362",
+              "mergedUrl": "https://github.com/dirkwa/espos-nmea-gateway/releases/download/v0.3.1/nmea-gateway-esp32-v0.3.1-merged.bin",
+              "mergedWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-nmea-gateway/release-assets/v0.3.1/nmea-gateway-esp32-v0.3.1-merged.bin",
+              "mergedBytes": 4128768,
+              "mergedSha256": "103374c2f2ce8175aa9a56c3952a871a03ebee5e35a62a012b62b7e0c5b90a2c",
+              "mergedByFlash": [
+                {
+                  "flashBytes": 4194304,
+                  "url": "https://github.com/dirkwa/espos-nmea-gateway/releases/download/v0.3.1/nmea-gateway-esp32-v0.3.1-merged-4mb.bin",
+                  "webUrl": "https://raw.githubusercontent.com/dirkwa/espos-nmea-gateway/release-assets/v0.3.1/nmea-gateway-esp32-v0.3.1-merged-4mb.bin",
+                  "bytes": 4128768,
+                  "sha256": "103374c2f2ce8175aa9a56c3952a871a03ebee5e35a62a012b62b7e0c5b90a2c"
+                },
+                {
+                  "flashBytes": 8388608,
+                  "url": "https://github.com/dirkwa/espos-nmea-gateway/releases/download/v0.3.1/nmea-gateway-esp32-v0.3.1-merged-8mb.bin",
+                  "webUrl": "https://raw.githubusercontent.com/dirkwa/espos-nmea-gateway/release-assets/v0.3.1/nmea-gateway-esp32-v0.3.1-merged-8mb.bin",
+                  "bytes": 8323072,
+                  "sha256": "306cc5d3dc279855a5d93b7263e080d152ea970f796ba0827b62fcc223b428c9"
+                },
+                {
+                  "flashBytes": 16777216,
+                  "url": "https://github.com/dirkwa/espos-nmea-gateway/releases/download/v0.3.1/nmea-gateway-esp32-v0.3.1-merged-16mb.bin",
+                  "webUrl": "https://raw.githubusercontent.com/dirkwa/espos-nmea-gateway/release-assets/v0.3.1/nmea-gateway-esp32-v0.3.1-merged-16mb.bin",
+                  "bytes": 15728640,
+                  "sha256": "8b9dbfb6c508737a84f4a3802de8410d64359b0a7030c86661d67ed1f578e1e9"
+                }
+              ]
+            },
+            {
+              "target": "esp32c3",
+              "boardId": "esp32c3-devkit",
+              "otaUrl": "https://github.com/dirkwa/espos-nmea-gateway/releases/download/v0.3.1/nmea-gateway-esp32c3-v0.3.1-ota.bin",
+              "otaWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-nmea-gateway/release-assets/v0.3.1/nmea-gateway-esp32c3-v0.3.1-ota.bin",
+              "otaBytes": 1380352,
+              "otaSha256": "af6f4a7c631143a9d0081b8e809b637a3abe3af38947f61a4cd210e4150a86b1",
+              "mergedUrl": "https://github.com/dirkwa/espos-nmea-gateway/releases/download/v0.3.1/nmea-gateway-esp32c3-v0.3.1-merged.bin",
+              "mergedWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-nmea-gateway/release-assets/v0.3.1/nmea-gateway-esp32c3-v0.3.1-merged.bin",
+              "mergedBytes": 4128768,
+              "mergedSha256": "2148da2c9485932461e0e21c0e5bccc5bf391403e897cfa151ffb5b9b4809403"
+            },
+            {
+              "target": "esp32c5",
+              "boardId": "waveshare-esp32-c5-wifi6-kit",
+              "otaUrl": "https://github.com/dirkwa/espos-nmea-gateway/releases/download/v0.3.1/nmea-gateway-esp32c5-v0.3.1-ota.bin",
+              "otaWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-nmea-gateway/release-assets/v0.3.1/nmea-gateway-esp32c5-v0.3.1-ota.bin",
+              "otaBytes": 1445888,
+              "otaSha256": "4cd7c323d090b3a2baa45a7167d4d5094c70d0518ace2c8e0dc037d2f1252cec",
+              "mergedUrl": "https://github.com/dirkwa/espos-nmea-gateway/releases/download/v0.3.1/nmea-gateway-esp32c5-v0.3.1-merged.bin",
+              "mergedWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-nmea-gateway/release-assets/v0.3.1/nmea-gateway-esp32c5-v0.3.1-merged.bin",
+              "mergedBytes": 15728640,
+              "mergedSha256": "679c087785a9cb4f76bd00ca1d2627876f3dd00938c3c7d9bdd240b36430193c"
+            },
+            {
+              "target": "esp32c6",
+              "boardId": "esp32c6-devkit",
+              "otaUrl": "https://github.com/dirkwa/espos-nmea-gateway/releases/download/v0.3.1/nmea-gateway-esp32c6-v0.3.1-ota.bin",
+              "otaWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-nmea-gateway/release-assets/v0.3.1/nmea-gateway-esp32c6-v0.3.1-ota.bin",
+              "otaBytes": 1445888,
+              "otaSha256": "1b9d1998409cb392d05c757eb74dc2d07b6ba1f8a3286fbee5bdd2e5afb18d1a",
+              "mergedUrl": "https://github.com/dirkwa/espos-nmea-gateway/releases/download/v0.3.1/nmea-gateway-esp32c6-v0.3.1-merged.bin",
+              "mergedWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-nmea-gateway/release-assets/v0.3.1/nmea-gateway-esp32c6-v0.3.1-merged.bin",
+              "mergedBytes": 4128768,
+              "mergedSha256": "e35c2f851e700ee7c5902104c41f5b0707c595c437a12fd41d22d86789bb54d0",
+              "mergedByFlash": [
+                {
+                  "flashBytes": 4194304,
+                  "url": "https://github.com/dirkwa/espos-nmea-gateway/releases/download/v0.3.1/nmea-gateway-esp32c6-v0.3.1-merged-4mb.bin",
+                  "webUrl": "https://raw.githubusercontent.com/dirkwa/espos-nmea-gateway/release-assets/v0.3.1/nmea-gateway-esp32c6-v0.3.1-merged-4mb.bin",
+                  "bytes": 4128768,
+                  "sha256": "e35c2f851e700ee7c5902104c41f5b0707c595c437a12fd41d22d86789bb54d0"
+                },
+                {
+                  "flashBytes": 8388608,
+                  "url": "https://github.com/dirkwa/espos-nmea-gateway/releases/download/v0.3.1/nmea-gateway-esp32c6-v0.3.1-merged-8mb.bin",
+                  "webUrl": "https://raw.githubusercontent.com/dirkwa/espos-nmea-gateway/release-assets/v0.3.1/nmea-gateway-esp32c6-v0.3.1-merged-8mb.bin",
+                  "bytes": 8323072,
+                  "sha256": "68dcf8abb5202bac3f16c40b8a066ecf8d21c7e47a60f194a807d82c07dfa8ed"
+                }
+              ]
+            },
+            {
+              "target": "esp32p4",
+              "boardId": "waveshare-p4-touch-7b",
+              "otaUrl": "https://github.com/dirkwa/espos-nmea-gateway/releases/download/v0.3.1/nmea-gateway-esp32p4-v0.3.1-ota.bin",
+              "otaWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-nmea-gateway/release-assets/v0.3.1/nmea-gateway-esp32p4-v0.3.1-ota.bin",
+              "otaBytes": 1314816,
+              "otaSha256": "f6c3f1aca0d6edef5cf9d3b5d1944d96f4c6c80964bdea50457fe9d290807767",
+              "mergedUrl": "https://github.com/dirkwa/espos-nmea-gateway/releases/download/v0.3.1/nmea-gateway-esp32p4-v0.3.1-merged.bin",
+              "mergedWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-nmea-gateway/release-assets/v0.3.1/nmea-gateway-esp32p4-v0.3.1-merged.bin",
+              "mergedBytes": 15728640,
+              "mergedSha256": "b4d497a4cebfc96573fd464dfa4d4630b398eff3f01b4033e6ec3fc20298d589"
+            },
+            {
+              "target": "esp32s3",
+              "boardId": "esp32s3-devkit",
+              "otaUrl": "https://github.com/dirkwa/espos-nmea-gateway/releases/download/v0.3.1/nmea-gateway-esp32s3-v0.3.1-ota.bin",
+              "otaWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-nmea-gateway/release-assets/v0.3.1/nmea-gateway-esp32s3-v0.3.1-ota.bin",
+              "otaBytes": 1314816,
+              "otaSha256": "3022b6ef463a0242599f248d0699d3421f2555d3c426b945eb42804a79729d3f",
+              "mergedUrl": "https://github.com/dirkwa/espos-nmea-gateway/releases/download/v0.3.1/nmea-gateway-esp32s3-v0.3.1-merged.bin",
+              "mergedWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-nmea-gateway/release-assets/v0.3.1/nmea-gateway-esp32s3-v0.3.1-merged.bin",
+              "mergedBytes": 4128768,
+              "mergedSha256": "9b406b5962d9f9fade731c56655a86ebd6c0aff0d465a9492ec57e6ddf85d804",
+              "mergedByFlash": [
+                {
+                  "flashBytes": 4194304,
+                  "url": "https://github.com/dirkwa/espos-nmea-gateway/releases/download/v0.3.1/nmea-gateway-esp32s3-v0.3.1-merged-4mb.bin",
+                  "webUrl": "https://raw.githubusercontent.com/dirkwa/espos-nmea-gateway/release-assets/v0.3.1/nmea-gateway-esp32s3-v0.3.1-merged-4mb.bin",
+                  "bytes": 4128768,
+                  "sha256": "9b406b5962d9f9fade731c56655a86ebd6c0aff0d465a9492ec57e6ddf85d804"
+                },
+                {
+                  "flashBytes": 8388608,
+                  "url": "https://github.com/dirkwa/espos-nmea-gateway/releases/download/v0.3.1/nmea-gateway-esp32s3-v0.3.1-merged-8mb.bin",
+                  "webUrl": "https://raw.githubusercontent.com/dirkwa/espos-nmea-gateway/release-assets/v0.3.1/nmea-gateway-esp32s3-v0.3.1-merged-8mb.bin",
+                  "bytes": 8323072,
+                  "sha256": "06a6fb20c81aeed7c8961cf53e4e99a865da91b07b6458a867495742e2e490dc"
+                },
+                {
+                  "flashBytes": 16777216,
+                  "url": "https://github.com/dirkwa/espos-nmea-gateway/releases/download/v0.3.1/nmea-gateway-esp32s3-v0.3.1-merged-16mb.bin",
+                  "webUrl": "https://raw.githubusercontent.com/dirkwa/espos-nmea-gateway/release-assets/v0.3.1/nmea-gateway-esp32s3-v0.3.1-merged-16mb.bin",
+                  "bytes": 15728640,
+                  "sha256": "29462546f3aea49375c05ab0e33eb0e5516579d84392c2daac521f3a149f2dc3"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "version": "0.3.0",
           "tag": "v0.3.0",
           "espos": "0.37.0",
@@ -3760,11 +3905,9 @@
               "target": "esp32",
               "boardId": "esp32-devkit",
               "otaUrl": "https://github.com/dirkwa/espos-nmea-gateway/releases/download/v0.1.0/nmea-gateway-esp32-v0.1.0-ota.bin",
-              "otaWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-nmea-gateway/release-assets/v0.1.0/nmea-gateway-esp32-v0.1.0-ota.bin",
               "otaBytes": 1380352,
               "otaSha256": "0e8b2fe370003f4035bfa060bc1e2b5c71bf65183e71d9a756501f25130113e6",
               "mergedUrl": "https://github.com/dirkwa/espos-nmea-gateway/releases/download/v0.1.0/nmea-gateway-esp32-v0.1.0-merged.bin",
-              "mergedWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-nmea-gateway/release-assets/v0.1.0/nmea-gateway-esp32-v0.1.0-merged.bin",
               "mergedBytes": 4128768,
               "mergedSha256": "8f3fe1676bf414381f1f2468219e04a1a38eaebca2e387dcbd0ccea3d62bc268"
             },
@@ -3772,11 +3915,9 @@
               "target": "esp32c3",
               "boardId": "esp32c3-devkit",
               "otaUrl": "https://github.com/dirkwa/espos-nmea-gateway/releases/download/v0.1.0/nmea-gateway-esp32c3-v0.1.0-ota.bin",
-              "otaWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-nmea-gateway/release-assets/v0.1.0/nmea-gateway-esp32c3-v0.1.0-ota.bin",
               "otaBytes": 1445888,
               "otaSha256": "0c67506e95f77e161bcef002a58b8baa246ad4396774e0884c9d6ab45d3faf37",
               "mergedUrl": "https://github.com/dirkwa/espos-nmea-gateway/releases/download/v0.1.0/nmea-gateway-esp32c3-v0.1.0-merged.bin",
-              "mergedWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-nmea-gateway/release-assets/v0.1.0/nmea-gateway-esp32c3-v0.1.0-merged.bin",
               "mergedBytes": 4128768,
               "mergedSha256": "6154764e96ca60d053296f8b244a935d46494c28e89965805a191f95dac46777"
             },
@@ -3784,11 +3925,9 @@
               "target": "esp32c5",
               "boardId": "waveshare-esp32-c5-wifi6-kit",
               "otaUrl": "https://github.com/dirkwa/espos-nmea-gateway/releases/download/v0.1.0/nmea-gateway-esp32c5-v0.1.0-ota.bin",
-              "otaWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-nmea-gateway/release-assets/v0.1.0/nmea-gateway-esp32c5-v0.1.0-ota.bin",
               "otaBytes": 1511424,
               "otaSha256": "2bffaa924652d0cef8a2f885d14a88e4cdd69688c00ecb20bfdb3dae5e7e423f",
               "mergedUrl": "https://github.com/dirkwa/espos-nmea-gateway/releases/download/v0.1.0/nmea-gateway-esp32c5-v0.1.0-merged.bin",
-              "mergedWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-nmea-gateway/release-assets/v0.1.0/nmea-gateway-esp32c5-v0.1.0-merged.bin",
               "mergedBytes": 15663104,
               "mergedSha256": "d139fee55e7fbfde8f362b236614bdc9b82f32599445a159e054c9fb968f1da7"
             },
@@ -3796,11 +3935,9 @@
               "target": "esp32c6",
               "boardId": "esp32c6-devkit",
               "otaUrl": "https://github.com/dirkwa/espos-nmea-gateway/releases/download/v0.1.0/nmea-gateway-esp32c6-v0.1.0-ota.bin",
-              "otaWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-nmea-gateway/release-assets/v0.1.0/nmea-gateway-esp32c6-v0.1.0-ota.bin",
               "otaBytes": 1511424,
               "otaSha256": "53bdb73d747586dfc1731a8b0baccdb59badee98dad93c2f315bbde0c44cf626",
               "mergedUrl": "https://github.com/dirkwa/espos-nmea-gateway/releases/download/v0.1.0/nmea-gateway-esp32c6-v0.1.0-merged.bin",
-              "mergedWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-nmea-gateway/release-assets/v0.1.0/nmea-gateway-esp32c6-v0.1.0-merged.bin",
               "mergedBytes": 4128768,
               "mergedSha256": "3bcf6c24445cc94be3ed813c138601e9b66c1e0c1a4ef4f4971d8a953f444fe4"
             },
@@ -3808,11 +3945,9 @@
               "target": "esp32s3",
               "boardId": "esp32s3-devkit",
               "otaUrl": "https://github.com/dirkwa/espos-nmea-gateway/releases/download/v0.1.0/nmea-gateway-esp32s3-v0.1.0-ota.bin",
-              "otaWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-nmea-gateway/release-assets/v0.1.0/nmea-gateway-esp32s3-v0.1.0-ota.bin",
               "otaBytes": 1380352,
               "otaSha256": "a76a82305c9705081af1ce7eec6f20eb43369bf39dc7a4e32e80b80cd413b0d9",
               "mergedUrl": "https://github.com/dirkwa/espos-nmea-gateway/releases/download/v0.1.0/nmea-gateway-esp32s3-v0.1.0-merged.bin",
-              "mergedWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-nmea-gateway/release-assets/v0.1.0/nmea-gateway-esp32s3-v0.1.0-merged.bin",
               "mergedBytes": 4128768,
               "mergedSha256": "cecfb91da15454d2f169d28684b5630b7017c6295888e57b3e9376a192319a25"
             }
