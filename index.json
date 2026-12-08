@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-08T18:00:49.808Z",
+  "updated": "2026-12-08T18:09:18.737Z",
   "esposLatest": "0.38.0",
   "projects": [
     {
@@ -385,6 +385,134 @@
       ],
       "official": true,
       "releases": [
+        {
+          "version": "1.5.1",
+          "tag": "v1.5.1",
+          "espos": "0.38.0",
+          "channel": "stable",
+          "publishedAt": "2026-12-08T17:58:09Z",
+          "notes": "bump espOS to v0.38.0 (#93) (498811f)",
+          "notesUrl": "https://github.com/dirkwa/espos-ble-gateway/releases/tag/v1.5.1",
+          "builds": [
+            {
+              "target": "esp32",
+              "boardId": "esp32-devkit",
+              "otaUrl": "https://github.com/dirkwa/espos-ble-gateway/releases/download/v1.5.1/ble-gateway-esp32-v1.5.1-ota.bin",
+              "otaWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-ble-gateway/release-assets/v1.5.1/ble-gateway-esp32-v1.5.1-ota.bin",
+              "otaBytes": 1642496,
+              "otaSha256": "ee307c9515d2096fd5c71fe0c72f3535c48b3ccc43b5c18bf0a782881f914654",
+              "mergedUrl": "https://github.com/dirkwa/espos-ble-gateway/releases/download/v1.5.1/ble-gateway-esp32-v1.5.1-merged.bin",
+              "mergedWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-ble-gateway/release-assets/v1.5.1/ble-gateway-esp32-v1.5.1-merged.bin",
+              "mergedBytes": 6225920,
+              "mergedSha256": "74c9baaa16a0f49c000ff00f3735d198591a0d39baf97a1ae67b349d3a7c0eaf",
+              "mergedByFlash": [
+                {
+                  "flashBytes": 8388608,
+                  "url": "https://github.com/dirkwa/espos-ble-gateway/releases/download/v1.5.1/ble-gateway-esp32-v1.5.1-merged-8mb.bin",
+                  "webUrl": "https://raw.githubusercontent.com/dirkwa/espos-ble-gateway/release-assets/v1.5.1/ble-gateway-esp32-v1.5.1-merged-8mb.bin",
+                  "bytes": 8323072,
+                  "sha256": "e4fc9cc30eb6d5f4579e42b687e974f68942a1b0578f5a94ffe487688afa4999"
+                },
+                {
+                  "flashBytes": 16777216,
+                  "url": "https://github.com/dirkwa/espos-ble-gateway/releases/download/v1.5.1/ble-gateway-esp32-v1.5.1-merged-16mb.bin",
+                  "webUrl": "https://raw.githubusercontent.com/dirkwa/espos-ble-gateway/release-assets/v1.5.1/ble-gateway-esp32-v1.5.1-merged-16mb.bin",
+                  "bytes": 15728640,
+                  "sha256": "c6127eb3100e5f6372953608afdb3d873eaed1af26c78bb1c251806dd4d3e4b4"
+                }
+              ]
+            },
+            {
+              "target": "esp32c5",
+              "boardId": "waveshare-esp32-c5-wifi6-kit",
+              "otaUrl": "https://github.com/dirkwa/espos-ble-gateway/releases/download/v1.5.1/ble-gateway-esp32c5-v1.5.1-ota.bin",
+              "otaWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-ble-gateway/release-assets/v1.5.1/ble-gateway-esp32c5-v1.5.1-ota.bin",
+              "otaBytes": 2035712,
+              "otaSha256": "bc2954e4f8d1d7ed637dffd05eeb23815a4a1d47d37d2f982ed32a7dc40b447c",
+              "mergedUrl": "https://github.com/dirkwa/espos-ble-gateway/releases/download/v1.5.1/ble-gateway-esp32c5-v1.5.1-merged.bin",
+              "mergedWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-ble-gateway/release-assets/v1.5.1/ble-gateway-esp32c5-v1.5.1-merged.bin",
+              "mergedBytes": 13565952,
+              "mergedSha256": "96969c4d9179606cf899ec759f631eb1e8952cd058742c204b70c852a08312c7"
+            },
+            {
+              "target": "esp32c6",
+              "boardId": "esp32c6-devkit",
+              "otaUrl": "https://github.com/dirkwa/espos-ble-gateway/releases/download/v1.5.1/ble-gateway-esp32c6-v1.5.1-ota.bin",
+              "otaWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-ble-gateway/release-assets/v1.5.1/ble-gateway-esp32c6-v1.5.1-ota.bin",
+              "otaBytes": 1970176,
+              "otaSha256": "12b3296f6d8fcd2aeb147c47e373f83ffe34d56af134587ccd7f732e63397ecc",
+              "mergedUrl": "https://github.com/dirkwa/espos-ble-gateway/releases/download/v1.5.1/ble-gateway-esp32c6-v1.5.1-merged.bin",
+              "mergedWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-ble-gateway/release-assets/v1.5.1/ble-gateway-esp32c6-v1.5.1-merged.bin",
+              "mergedBytes": 6225920,
+              "mergedSha256": "acaaccc7dd7971bb4b29c4cc8adadf97b924d59e5990a7236fe51efaa3930fc6",
+              "mergedByFlash": [
+                {
+                  "flashBytes": 8388608,
+                  "url": "https://github.com/dirkwa/espos-ble-gateway/releases/download/v1.5.1/ble-gateway-esp32c6-v1.5.1-merged-8mb.bin",
+                  "webUrl": "https://raw.githubusercontent.com/dirkwa/espos-ble-gateway/release-assets/v1.5.1/ble-gateway-esp32c6-v1.5.1-merged-8mb.bin",
+                  "bytes": 8323072,
+                  "sha256": "75d8117139299671630096849890c94eaa0b1c3983e594c8a63be77a09efb734"
+                },
+                {
+                  "flashBytes": 16777216,
+                  "url": "https://github.com/dirkwa/espos-ble-gateway/releases/download/v1.5.1/ble-gateway-esp32c6-v1.5.1-merged-16mb.bin",
+                  "webUrl": "https://raw.githubusercontent.com/dirkwa/espos-ble-gateway/release-assets/v1.5.1/ble-gateway-esp32c6-v1.5.1-merged-16mb.bin",
+                  "bytes": 15728640,
+                  "sha256": "936ab59f11dbb489b593dadc24a46ffdfac614daa693d367146951943757108c"
+                }
+              ]
+            },
+            {
+              "target": "esp32p4",
+              "boardId": "waveshare-p4-poe",
+              "otaUrl": "https://github.com/dirkwa/espos-ble-gateway/releases/download/v1.5.1/ble-gateway-esp32p4-v1.5.1-ota.bin",
+              "otaWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-ble-gateway/release-assets/v1.5.1/ble-gateway-esp32p4-v1.5.1-ota.bin",
+              "otaBytes": 1576960,
+              "otaSha256": "775c6955884a741a5a231ee4d4e12de88ed20b9ce3b3fbaae9bb227d198806af",
+              "mergedUrl": "https://github.com/dirkwa/espos-ble-gateway/releases/download/v1.5.1/ble-gateway-esp32p4-v1.5.1-merged.bin",
+              "mergedWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-ble-gateway/release-assets/v1.5.1/ble-gateway-esp32p4-v1.5.1-merged.bin",
+              "mergedBytes": 6225920,
+              "mergedSha256": "778dc066fe7aad766f31b9e7b16aa19e9773f49df6411f7dedc8c257fd785601",
+              "mergedByFlash": [
+                {
+                  "flashBytes": 16777216,
+                  "url": "https://github.com/dirkwa/espos-ble-gateway/releases/download/v1.5.1/ble-gateway-esp32p4-v1.5.1-merged-16mb.bin",
+                  "webUrl": "https://raw.githubusercontent.com/dirkwa/espos-ble-gateway/release-assets/v1.5.1/ble-gateway-esp32p4-v1.5.1-merged-16mb.bin",
+                  "bytes": 15728640,
+                  "sha256": "1587e0972335f779e48f31778a384214284d6bb1beca72c0de3a014da12269ee"
+                }
+              ]
+            },
+            {
+              "target": "esp32s3",
+              "boardId": "esp32s3-devkit",
+              "otaUrl": "https://github.com/dirkwa/espos-ble-gateway/releases/download/v1.5.1/ble-gateway-esp32s3-v1.5.1-ota.bin",
+              "otaWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-ble-gateway/release-assets/v1.5.1/ble-gateway-esp32s3-v1.5.1-ota.bin",
+              "otaBytes": 1642496,
+              "otaSha256": "5a9dd24ecde0411ad3a6bdb6b89fb397890171a41c8113d9cf0c62d146257286",
+              "mergedUrl": "https://github.com/dirkwa/espos-ble-gateway/releases/download/v1.5.1/ble-gateway-esp32s3-v1.5.1-merged.bin",
+              "mergedWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-ble-gateway/release-assets/v1.5.1/ble-gateway-esp32s3-v1.5.1-merged.bin",
+              "mergedBytes": 6225920,
+              "mergedSha256": "b5ce760de373a2c6e0a2a22a94f8744020e9738ed967289c12629c29b8a38547",
+              "mergedByFlash": [
+                {
+                  "flashBytes": 8388608,
+                  "url": "https://github.com/dirkwa/espos-ble-gateway/releases/download/v1.5.1/ble-gateway-esp32s3-v1.5.1-merged-8mb.bin",
+                  "webUrl": "https://raw.githubusercontent.com/dirkwa/espos-ble-gateway/release-assets/v1.5.1/ble-gateway-esp32s3-v1.5.1-merged-8mb.bin",
+                  "bytes": 8323072,
+                  "sha256": "9ae2aeb4cc8812c487b09848e2321b755bf04b4ee3cc3f5f6e10e0fc24139a35"
+                },
+                {
+                  "flashBytes": 16777216,
+                  "url": "https://github.com/dirkwa/espos-ble-gateway/releases/download/v1.5.1/ble-gateway-esp32s3-v1.5.1-merged-16mb.bin",
+                  "webUrl": "https://raw.githubusercontent.com/dirkwa/espos-ble-gateway/release-assets/v1.5.1/ble-gateway-esp32s3-v1.5.1-merged-16mb.bin",
+                  "bytes": 15728640,
+                  "sha256": "bb05806db6cdc26be8c8070f08a57f39cba54d43586bef4f8bfd16beed92aec6"
+                }
+              ]
+            }
+          ]
+        },
         {
           "version": "1.5.0",
           "tag": "v1.5.0",
@@ -910,25 +1038,21 @@
               "target": "esp32",
               "boardId": "esp32-devkit",
               "otaUrl": "https://github.com/dirkwa/espos-ble-gateway/releases/download/v1.3.0/ble-gateway-esp32-v1.3.0-ota.bin",
-              "otaWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-ble-gateway/release-assets/v1.3.0/ble-gateway-esp32-v1.3.0-ota.bin",
               "otaBytes": 1904640,
               "otaSha256": "5b8036df5b791dc80402cb205c03b167dcbd8712df0959e072e11a645f9648be",
               "mergedUrl": "https://github.com/dirkwa/espos-ble-gateway/releases/download/v1.3.0/ble-gateway-esp32-v1.3.0-merged.bin",
-              "mergedWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-ble-gateway/release-assets/v1.3.0/ble-gateway-esp32-v1.3.0-merged.bin",
               "mergedBytes": 6225920,
               "mergedSha256": "d56ffd9d99a2c4cbeae17c0f62ae63a3bc527601ae15e35b1e94a39da9ed4cf6",
               "mergedByFlash": [
                 {
                   "flashBytes": 8388608,
                   "url": "https://github.com/dirkwa/espos-ble-gateway/releases/download/v1.3.0/ble-gateway-esp32-v1.3.0-merged-8mb.bin",
-                  "webUrl": "https://raw.githubusercontent.com/dirkwa/espos-ble-gateway/release-assets/v1.3.0/ble-gateway-esp32-v1.3.0-merged-8mb.bin",
                   "bytes": 8323072,
                   "sha256": "d83db7613571f3354a3b67b08a9eb48799ec01c4fc7403f8a976a3ce77f707c0"
                 },
                 {
                   "flashBytes": 16777216,
                   "url": "https://github.com/dirkwa/espos-ble-gateway/releases/download/v1.3.0/ble-gateway-esp32-v1.3.0-merged-16mb.bin",
-                  "webUrl": "https://raw.githubusercontent.com/dirkwa/espos-ble-gateway/release-assets/v1.3.0/ble-gateway-esp32-v1.3.0-merged-16mb.bin",
                   "bytes": 15728640,
                   "sha256": "8e9cb04a9d221b80d0d6f68532fd98561b69d2c8d06b9189c71bd80739e219d2"
                 }
@@ -938,11 +1062,9 @@
               "target": "esp32c5",
               "boardId": "waveshare-esp32-c5-wifi6-kit",
               "otaUrl": "https://github.com/dirkwa/espos-ble-gateway/releases/download/v1.3.0/ble-gateway-esp32c5-v1.3.0-ota.bin",
-              "otaWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-ble-gateway/release-assets/v1.3.0/ble-gateway-esp32c5-v1.3.0-ota.bin",
               "otaBytes": 2297856,
               "otaSha256": "1cabe853fc2dbbb17628443020627a25a2ad501582d3ef50cd9010f4bd643c79",
               "mergedUrl": "https://github.com/dirkwa/espos-ble-gateway/releases/download/v1.3.0/ble-gateway-esp32c5-v1.3.0-merged.bin",
-              "mergedWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-ble-gateway/release-assets/v1.3.0/ble-gateway-esp32c5-v1.3.0-merged.bin",
               "mergedBytes": 13565952,
               "mergedSha256": "1bd4c9a46cfeb97904308249512638363a7fd41e0665db4d2603f518d5338d44"
             },
@@ -950,25 +1072,21 @@
               "target": "esp32c6",
               "boardId": "esp32c6-devkit",
               "otaUrl": "https://github.com/dirkwa/espos-ble-gateway/releases/download/v1.3.0/ble-gateway-esp32c6-v1.3.0-ota.bin",
-              "otaWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-ble-gateway/release-assets/v1.3.0/ble-gateway-esp32c6-v1.3.0-ota.bin",
               "otaBytes": 2297856,
               "otaSha256": "58a33257dcdd46b4a611d76b2915bba3e0ad430af307ecadcbd5a3ce6468ae6d",
               "mergedUrl": "https://github.com/dirkwa/espos-ble-gateway/releases/download/v1.3.0/ble-gateway-esp32c6-v1.3.0-merged.bin",
-              "mergedWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-ble-gateway/release-assets/v1.3.0/ble-gateway-esp32c6-v1.3.0-merged.bin",
               "mergedBytes": 6225920,
               "mergedSha256": "84aec488dafd14c195bd0ba7eeab1365d63e99628c34fe7bb80daf6db480f848",
               "mergedByFlash": [
                 {
                   "flashBytes": 8388608,
                   "url": "https://github.com/dirkwa/espos-ble-gateway/releases/download/v1.3.0/ble-gateway-esp32c6-v1.3.0-merged-8mb.bin",
-                  "webUrl": "https://raw.githubusercontent.com/dirkwa/espos-ble-gateway/release-assets/v1.3.0/ble-gateway-esp32c6-v1.3.0-merged-8mb.bin",
                   "bytes": 8323072,
                   "sha256": "121367cc85965ce45c1eb0aee8976830ce94d99082cbc7f8d1cd09106869ee0e"
                 },
                 {
                   "flashBytes": 16777216,
                   "url": "https://github.com/dirkwa/espos-ble-gateway/releases/download/v1.3.0/ble-gateway-esp32c6-v1.3.0-merged-16mb.bin",
-                  "webUrl": "https://raw.githubusercontent.com/dirkwa/espos-ble-gateway/release-assets/v1.3.0/ble-gateway-esp32c6-v1.3.0-merged-16mb.bin",
                   "bytes": 15728640,
                   "sha256": "fac324c03202f96bd385d6d59b1fead6972222657e44fc3cf6ee3a3f0f9e47d4"
                 }
@@ -978,18 +1096,15 @@
               "target": "esp32p4",
               "boardId": "waveshare-p4-poe",
               "otaUrl": "https://github.com/dirkwa/espos-ble-gateway/releases/download/v1.3.0/ble-gateway-esp32p4-v1.3.0-ota.bin",
-              "otaWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-ble-gateway/release-assets/v1.3.0/ble-gateway-esp32p4-v1.3.0-ota.bin",
               "otaBytes": 1904640,
               "otaSha256": "c83dbcac9a3eed66cc74a9da42912ba7d4979291ce8289ed433098a1d716a4de",
               "mergedUrl": "https://github.com/dirkwa/espos-ble-gateway/releases/download/v1.3.0/ble-gateway-esp32p4-v1.3.0-merged.bin",
-              "mergedWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-ble-gateway/release-assets/v1.3.0/ble-gateway-esp32p4-v1.3.0-merged.bin",
               "mergedBytes": 6225920,
               "mergedSha256": "a091eab529c9aef9ec5783e4b9ae502d04cac6adf5cfdcef66959ec10f39424b",
               "mergedByFlash": [
                 {
                   "flashBytes": 16777216,
                   "url": "https://github.com/dirkwa/espos-ble-gateway/releases/download/v1.3.0/ble-gateway-esp32p4-v1.3.0-merged-16mb.bin",
-                  "webUrl": "https://raw.githubusercontent.com/dirkwa/espos-ble-gateway/release-assets/v1.3.0/ble-gateway-esp32p4-v1.3.0-merged-16mb.bin",
                   "bytes": 15728640,
                   "sha256": "98ba35610908c1b4f8ef7716fd76b15c1441aa02deaa454a002a44e18be1b77e"
                 }
@@ -999,25 +1114,21 @@
               "target": "esp32s3",
               "boardId": "esp32s3-devkit",
               "otaUrl": "https://github.com/dirkwa/espos-ble-gateway/releases/download/v1.3.0/ble-gateway-esp32s3-v1.3.0-ota.bin",
-              "otaWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-ble-gateway/release-assets/v1.3.0/ble-gateway-esp32s3-v1.3.0-ota.bin",
               "otaBytes": 1839104,
               "otaSha256": "4bebcd5e914b3254c7cb95dfcd4d38011b333f88a4a0d6ecff57e36406a37bd7",
               "mergedUrl": "https://github.com/dirkwa/espos-ble-gateway/releases/download/v1.3.0/ble-gateway-esp32s3-v1.3.0-merged.bin",
-              "mergedWebUrl": "https://raw.githubusercontent.com/dirkwa/espos-ble-gateway/release-assets/v1.3.0/ble-gateway-esp32s3-v1.3.0-merged.bin",
               "mergedBytes": 6225920,
               "mergedSha256": "533db0d5d018935c8b6a86a7e93ae6c4d8a823c3bcf3b4d131afc906d6e32c97",
               "mergedByFlash": [
                 {
                   "flashBytes": 8388608,
                   "url": "https://github.com/dirkwa/espos-ble-gateway/releases/download/v1.3.0/ble-gateway-esp32s3-v1.3.0-merged-8mb.bin",
-                  "webUrl": "https://raw.githubusercontent.com/dirkwa/espos-ble-gateway/release-assets/v1.3.0/ble-gateway-esp32s3-v1.3.0-merged-8mb.bin",
                   "bytes": 8323072,
                   "sha256": "7bef2810237b757073d716f9a633e0eb62482a23316f93a9307e3f1903acb176"
                 },
                 {
                   "flashBytes": 16777216,
                   "url": "https://github.com/dirkwa/espos-ble-gateway/releases/download/v1.3.0/ble-gateway-esp32s3-v1.3.0-merged-16mb.bin",
-                  "webUrl": "https://raw.githubusercontent.com/dirkwa/espos-ble-gateway/release-assets/v1.3.0/ble-gateway-esp32s3-v1.3.0-merged-16mb.bin",
                   "bytes": 15728640,
                   "sha256": "5b1c392b29345e8f1468716870e5bf93da1404d84d44618dd09e1769fdedd8f6"
                 }
