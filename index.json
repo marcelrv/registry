@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated": "2026-12-07T17:45:31.604Z",
-  "esposLatest": "0.37.1",
+  "updated": "2026-12-08T13:21:15.124Z",
+  "esposLatest": "0.38.0",
   "projects": [
     {
       "id": "8relay",
@@ -4367,7 +4367,7 @@
           "id": "cockpit",
           "name": "P4 Cockpit",
           "boardId": "waveshare-p4-touch-x-7",
-          "downloads": 60
+          "downloads": 61
         },
         {
           "id": "ble-gateway",
@@ -4464,7 +4464,7 @@
           "id": "waveshare-p4-touch-x-7",
           "name": "Waveshare ESP32-P4 7-inch touch display (X series, 720x1280)",
           "fits": true,
-          "downloads": 60
+          "downloads": 61
         }
       ]
     },
@@ -4576,7 +4576,7 @@
           "id": "waveshare-p4-touch-x-7",
           "name": "Waveshare ESP32-P4 7-inch touch display (X series, 720x1280)",
           "fits": false,
-          "downloads": 60
+          "downloads": 61
         },
         {
           "id": "esp32-devkit",
